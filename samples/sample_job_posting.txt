@@ -1,0 +1,37 @@
+Alternance – Développeur Full-Stack (H/F)
+Entreprise : FinTechCorp
+Lieu : Paris La Défense
+Durée : 12-24 mois, rythme 3 semaines entreprise / 1 semaine école
+
+À propos du poste :
+Nous recherchons un(e) alternant(e) développeur full-stack pour rejoindre notre équipe plateforme.
+Vous participerez à la conception et au développement de nos APIs internes ainsi qu'à la modernisation
+de notre infrastructure cloud.
+
+Compétences requises (must-have) :
+- Maîtrise de TypeScript et Node.js en environnement de production
+- Expérience avec React.js pour le développement d'interfaces front-end
+- Bonne connaissance de Docker et des pratiques CI/CD
+- Notions solides de conception d'API REST/OpenAPI
+- Anglais professionnel (niveau B2 minimum)
+
+Compétences souhaitées (nice-to-have / atouts) :
+- Expérience avec Kubernetes et le déploiement sur AWS ou GCP
+- Connaissance de GraphQL
+- Expérience avec des pipelines Jenkins
+- Sensibilité pour les sujets d'IA générative / LLM
+
+Serait un plus :
+- Certification AWS (type AWS Certified Developer)
+- Contribution à des projets open source
+- Connaissance de Rust ou Go
+
+Profil recherché :
+- Étudiant(e) en cycle ingénieur ou équivalent, spécialisation développement logiciel
+- Autonomie, rigueur et bon relationnel avec les équipes produit
+- Anglais courant à l'écrit comme à l'oral
+
+Ce que nous offrons :
+- Environnement technique moderne (microservices, API-first)
+- Mentorat par des ingénieurs seniors
+- Possibilité d'embauche à l'issue de l'alternance
