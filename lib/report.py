@@ -71,12 +71,8 @@ def build_markdown_report(
     return "\n".join(lines)
 
 
-def write_report(content: str, output_path: str | None = None) -> Path:
-    if output_path:
-        path = Path(output_path)
-    else:
-        timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-        path = Path("reports") / f"report_{timestamp}.md"
+def write_report(content: str, output_path: str | Path) -> Path:
+    path = Path(output_path)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(content, encoding="utf-8")
     return path
